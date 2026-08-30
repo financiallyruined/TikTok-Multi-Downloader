@@ -1,3 +1,5 @@
+
+
 # MultiTok
 A simple Python script that downloads TikTok videos and photos concurrently, with or without a watermark.
 
@@ -30,7 +32,7 @@ Step 4. Install requirements
 
 ## Available Options
 ```
-usage: multitok.py [-h] [--links LINKS] [--no-watermark | --watermark] [--workers WORKERS] [--api-version {v1,v2}] [--save-metadata] [--skip-existing] [--no-folders] [--output-dir OUTPUT_DIR]
+usage: multitok.py [-h] [--links LINKS] [--no-watermark | --watermark] [--workers WORKERS] [--api-version {v1,v2,v3}] [--save-metadata] [--skip-existing] [--no-folders] [--output-dir OUTPUT_DIR]
 
 Multitok: A simple script that downloads TikTok videos concurrently.
 
@@ -40,7 +42,7 @@ options:
   --no-watermark        Download videos without watermarks. (Default)
   --watermark           Download videos with watermarks.
   --workers WORKERS     Number of concurrent downloads. (Default: 3)
-  --api-version {v1,v2}
+  --api-version {v1,v2,v3}
                         API version to use for downloading videos. (Default: v2)
   --save-metadata       Write video metadata to file if specified.
   --skip-existing       Skip downloading videos that already exist.
